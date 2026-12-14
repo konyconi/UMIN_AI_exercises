@@ -6,3 +6,5 @@ __pycache__/
 upload_cviceni.bat
 PROVOZ.md
 zdroje/publikovat.txt
+name-that-llm/
+submission.parquet
