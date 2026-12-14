@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Prakticka prednaska 11b - Kdo to napsal? (soutez Kaggle Name That LLM).
 
-Notebook se pousti zive u projektoru behem prednasky (deck
+Notebook k vyzkouseni pro studenty; na prednasce se jen ukaze (deck
 UMIN_DL_11b_kdo_to_napsal.tex). Cisla v decku pochazeji z behu
 prednasky/dl11b_experimenty.py, ktery pouziva tytez funkce a tytez seedy.
 Data soutez zakazuje sirit dal -- kazdy si je stahne sam.
