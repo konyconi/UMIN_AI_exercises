@@ -45,6 +45,10 @@ PRAKTICKE = {
     '05b': ('První síť od dat po test (praktická přednáška)',
             '+ `torch`, `torchvision`', 'MNIST (12 MB, stáhne se sám)',
             'asi 7 minut'),
+    '11b': ('Kdo to napsal? Soutěž Name That LLM (praktická přednáška)',
+            '+ `pandas`, `scipy`, `transformers`, `peft`',
+            'Name That LLM z Kaggle (každý si stáhne sám)',
+            'na CPU neměřeno, počítá s GPU'),
 }
 
 # notebooky k predmetu AKTI (akti/AKTI_*.ipynb, generuji se ze zdroje/akti_*.py);
@@ -161,6 +165,13 @@ def main(argv):
         akti_sekce = ''
 
     torch_pozn = ''
+    if '11b' in pr:
+        torch_pozn += ('\n\nNotebook 11b potřebuje data soutěže'
+                       '\n[Name That LLM](https://www.kaggle.com/competitions/name-that-llm).'
+                       '\nPravidla soutěže zakazují data šířit dál, proto tu nejsou: každý si'
+                       '\nje stáhne sám po přijetí pravidel (postup je v oddílu 1 notebooku).'
+                       '\nPočítá s GPU (Colab nebo Kaggle, T4); kdyby v Colabu chyběl `peft`,'
+                       '\nstačí `!pip install peft`.')
     if not (set(publik) & {7, 8, 9, 10, 11, 12, 13}) and not pr:
         torch_pozn = ('\n\n`requirements.txt` uvádí i `torch`; ten je potřeba'
                       '\nteprve od sedmého cvičení.')
